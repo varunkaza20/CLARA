@@ -1,0 +1,14 @@
+{
+ "additivity_max_abs_error": 6.217248937900877e-15,
+ "shap_rho_mean": 0.7477340717138828,
+ "shap_rho_median": 0.8225482076888726,
+ "shap_rho_by_dataset": {
+  "icu": 0.6385,
+  "pbc": 0.8429,
+  "rotterdam": 0.8292,
+  "stroke": 0.6604,
+  "sylhet": 0.8729,
+  "thyroid": 0.5775
+ },
+ "n_view_fold_pairs": 52
+}

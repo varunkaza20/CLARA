@@ -1,0 +1,288 @@
+{
+ "complete/logloss": {
+  "friedman_chi2": 17.377777777777794,
+  "friedman_p": 0.026407082539855603,
+  "mean_rank": {
+   "CLARA": 2.8333333333333335,
+   "LightGBM": 7.166666666666667,
+   "XGBoost": 6.5,
+   "Logistic regression": 7.0,
+   "Soft vote": 5.333333333333333,
+   "Calibrated soft vote": 5.333333333333333,
+   "Stacking": 3.5,
+   "Best single agent": 3.8333333333333335,
+   "Pool, no awareness": 3.5
+  },
+  "n_methods": 9
+ },
+ "complete/brier": {
+  "friedman_chi2": 15.288888888888891,
+  "friedman_p": 0.053765696148175245,
+  "mean_rank": {
+   "CLARA": 3.3333333333333335,
+   "LightGBM": 7.166666666666667,
+   "XGBoost": 6.5,
+   "Logistic regression": 6.333333333333333,
+   "Soft vote": 5.5,
+   "Calibrated soft vote": 5.666666666666667,
+   "Stacking": 3.1666666666666665,
+   "Best single agent": 3.6666666666666665,
+   "Pool, no awareness": 3.6666666666666665
+  },
+  "n_methods": 9
+ },
+ "complete/ece": {
+  "friedman_chi2": 17.51111111111112,
+  "friedman_p": 0.025205766172325856,
+  "mean_rank": {
+   "CLARA": 2.5,
+   "LightGBM": 6.0,
+   "XGBoost": 5.666666666666667,
+   "Logistic regression": 6.0,
+   "Soft vote": 7.166666666666667,
+   "Calibrated soft vote": 6.666666666666667,
+   "Stacking": 3.8333333333333335,
+   "Best single agent": 4.0,
+   "Pool, no awareness": 3.1666666666666665
+  },
+  "n_methods": 9
+ },
+ "complete/auroc": {
+  "friedman_chi2": 21.70473537604457,
+  "friedman_p": 0.005493234250267682,
+  "mean_rank": {
+   "CLARA": 3.0,
+   "LightGBM": 7.166666666666667,
+   "XGBoost": 6.666666666666667,
+   "Logistic regression": 8.0,
+   "Soft vote": 5.166666666666667,
+   "Calibrated soft vote": 4.0,
+   "Stacking": 4.0,
+   "Best single agent": 3.6666666666666665,
+   "Pool, no awareness": 3.3333333333333335
+  },
+  "n_methods": 9
+ },
+ "outage/logloss": {
+  "friedman_chi2": 29.200000000000017,
+  "friedman_p": 0.0002924624101047701,
+  "mean_rank": {
+   "CLARA": 1.0,
+   "LightGBM": 8.666666666666666,
+   "XGBoost": 5.833333333333333,
+   "Logistic regression": 4.833333333333333,
+   "Soft vote": 3.8333333333333335,
+   "Calibrated soft vote": 3.5,
+   "Stacking": 6.5,
+   "Best single agent": 5.666666666666667,
+   "Pool, no awareness": 5.166666666666667
+  },
+  "n_methods": 9
+ },
+ "outage/brier": {
+  "friedman_chi2": 24.444444444444457,
+  "friedman_p": 0.001929642622153541,
+  "mean_rank": {
+   "CLARA": 1.0,
+   "LightGBM": 7.5,
+   "XGBoost": 7.333333333333333,
+   "Logistic regression": 5.833333333333333,
+   "Soft vote": 5.0,
+   "Calibrated soft vote": 3.8333333333333335,
+   "Stacking": 5.0,
+   "Best single agent": 5.333333333333333,
+   "Pool, no awareness": 4.166666666666667
+  },
+  "n_methods": 9
+ },
+ "outage/ece": {
+  "friedman_chi2": 23.77777777777777,
+  "friedman_p": 0.0024968216560764967,
+  "mean_rank": {
+   "CLARA": 1.1666666666666667,
+   "LightGBM": 7.5,
+   "XGBoost": 7.333333333333333,
+   "Logistic regression": 4.166666666666667,
+   "Soft vote": 6.166666666666667,
+   "Calibrated soft vote": 5.333333333333333,
+   "Stacking": 4.166666666666667,
+   "Best single agent": 4.333333333333333,
+   "Pool, no awareness": 4.833333333333333
+  },
+  "n_methods": 9
+ },
+ "outage/auroc": {
+  "friedman_chi2": 14.453407510431157,
+  "friedman_p": 0.07068651697336639,
+  "mean_rank": {
+   "CLARA": 2.4166666666666665,
+   "LightGBM": 6.5,
+   "XGBoost": 6.166666666666667,
+   "Logistic regression": 7.083333333333333,
+   "Soft vote": 5.0,
+   "Calibrated soft vote": 4.5,
+   "Stacking": 5.666666666666667,
+   "Best single agent": 3.8333333333333335,
+   "Pool, no awareness": 3.8333333333333335
+  },
+  "n_methods": 9
+ },
+ "bootstrap_logloss_gain": {
+  "complete/LightGBM": {
+   "mean": 0.03429652980174052,
+   "lo": 0.009829001582429732,
+   "hi": 0.06460070629368452,
+   "per_dataset": {
+    "sylhet": 0.019908663952909605,
+    "thyroid": -0.0017539803185889907,
+    "stroke": 0.00782280732972973,
+    "pbc": 0.06179811464413859,
+    "rotterdam": 0.018645355923811113,
+    "icu": 0.09935821727844307
+   }
+  },
+  "complete/XGBoost": {
+   "mean": 0.02464977178389084,
+   "lo": 0.006523086698511822,
+   "hi": 0.046533235284580206,
+   "per_dataset": {
+    "sylhet": 0.042386924647115604,
+    "thyroid": 0.00034880676825179563,
+    "stroke": 0.0017106689700683297,
+    "pbc": 0.031165695481678024,
+    "rotterdam": 0.003853873232752658,
+    "icu": 0.0684326616034786
+   }
+  },
+  "complete/Logistic regression": {
+   "mean": 0.04083758471191397,
+   "lo": 0.00872718027210403,
+   "hi": 0.08347888977495059,
+   "per_dataset": {
+    "sylhet": 0.13359373268696922,
+    "thyroid": 0.06334641625906011,
+    "stroke": 0.0008873881444678988,
+    "pbc": 0.03585833618526779,
+    "rotterdam": 0.009200773842133914,
+    "icu": 0.002138861153584859
+   }
+  },
+  "complete/Soft vote": {
+   "mean": 0.020299532359000883,
+   "lo": -0.004755098328505417,
+   "hi": 0.05012153792822699,
+   "per_dataset": {
+    "sylhet": 0.05183471810955484,
+    "thyroid": 0.08146882290985308,
+    "stroke": 0.005250494123840516,
+    "pbc": -0.010488739801552127,
+    "rotterdam": 0.0022440203651239443,
+    "icu": -0.008512121552814944
+   }
+  },
+  "complete/Stacking": {
+   "mean": 0.004309291781025563,
+   "lo": -0.006054295001782818,
+   "hi": 0.015402059800893111,
+   "per_dataset": {
+    "sylhet": -0.012690359636618048,
+    "thyroid": -0.006337907233708161,
+    "stroke": 0.0003088931610203405,
+    "pbc": 0.01768323338101374,
+    "rotterdam": 0.0008653818649777545,
+    "icu": 0.026026509149467747
+   }
+  },
+  "complete/w/o awareness": {
+   "mean": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "per_dataset": {
+    "sylhet": 0.0,
+    "thyroid": 0.0,
+    "stroke": 0.0,
+    "pbc": 0.0,
+    "rotterdam": 0.0,
+    "icu": 0.0
+   }
+  },
+  "outage/LightGBM": {
+   "mean": 0.19430851849649947,
+   "lo": 0.05878142626324504,
+   "hi": 0.361185145556773,
+   "per_dataset": {
+    "sylhet": 0.5674603202597946,
+    "thyroid": 0.1387636836178416,
+    "stroke": 0.0074556085320245935,
+    "pbc": 0.3185106204113878,
+    "rotterdam": 0.03640419363582792,
+    "icu": 0.09725668452212027
+   }
+  },
+  "outage/XGBoost": {
+   "mean": 0.13526503911615706,
+   "lo": 0.03316713109764216,
+   "hi": 0.2733942033828571,
+   "per_dataset": {
+    "sylhet": 0.4521864222411377,
+    "thyroid": 0.0946019845245765,
+    "stroke": 0.0034193177535410957,
+    "pbc": 0.19193811932968075,
+    "rotterdam": 0.012749703711707028,
+    "icu": 0.05669468713629927
+   }
+  },
+  "outage/Logistic regression": {
+   "mean": 0.08400536092011389,
+   "lo": 0.01865015968692843,
+   "hi": 0.18864870522769292,
+   "per_dataset": {
+    "sylhet": 0.33237904944135976,
+    "thyroid": 0.07854912515827905,
+    "stroke": 0.009267431594342984,
+    "pbc": 0.06274382572386761,
+    "rotterdam": 0.009529535606183082,
+    "icu": 0.011563197996650842
+   }
+  },
+  "outage/Soft vote": {
+   "mean": 0.07075470398696034,
+   "lo": 0.010835785116410793,
+   "hi": 0.16208577163742546,
+   "per_dataset": {
+    "sylhet": 0.2923526766823369,
+    "thyroid": 0.045126219201917284,
+    "stroke": 0.00520416137370755,
+    "pbc": 0.07423823987069522,
+    "rotterdam": 0.005733684837077813,
+    "icu": 0.0018732419560272828
+   }
+  },
+  "outage/Stacking": {
+   "mean": 0.13222733733073322,
+   "lo": 0.026933399397176455,
+   "hi": 0.28240743959192827,
+   "per_dataset": {
+    "sylhet": 0.4674658114615461,
+    "thyroid": 0.17431044860065295,
+    "stroke": 0.004441680118924762,
+    "pbc": 0.11329507444735376,
+    "rotterdam": 0.0055709523419336104,
+    "icu": 0.028280057013988225
+   }
+  },
+  "outage/w/o awareness": {
+   "mean": 0.1040961816794022,
+   "lo": 0.014099027560835342,
+   "hi": 0.24425335935502898,
+   "per_dataset": {
+    "sylhet": 0.4242098977526866,
+    "thyroid": 0.12225031297948005,
+    "stroke": 0.003860495187527707,
+    "pbc": 0.06777909813595306,
+    "rotterdam": 0.003616234264084639,
+    "icu": 0.002861051756680999
+   }
+  }
+ }
+}

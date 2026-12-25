@@ -1,0 +1,56 @@
+{
+ "frozen": "2026-12-23",
+ "wave2": [
+  "cardiac",
+  "birthwt",
+  "nodules",
+  "prostate",
+  "stranded",
+  "melanoma",
+  "lungca",
+  "ncbirths"
+ ],
+ "rule": "binary clinical outcome, n>=150, p>=5, public Rdatasets table; chosen before any model was run on them; code frozen (no design change after first wave-2 run)",
+ "summary": {
+  "cardiac": {
+   "n": 299,
+   "p": 11,
+   "prev": 0.321
+  },
+  "birthwt": {
+   "n": 189,
+   "p": 8,
+   "prev": 0.312
+  },
+  "nodules": {
+   "n": 999,
+   "p": 16,
+   "prev": 0.224
+  },
+  "prostate": {
+   "n": 316,
+   "p": 15,
+   "prev": 0.171
+  },
+  "stranded": {
+   "n": 768,
+   "p": 10,
+   "prev": 0.404
+  },
+  "melanoma": {
+   "n": 191,
+   "p": 5,
+   "prev": 0.298
+  },
+  "lungca": {
+   "n": 186,
+   "p": 7,
+   "prev": 0.651
+  },
+  "ncbirths": {
+   "n": 1450,
+   "p": 8,
+   "prev": 0.086
+  }
+ }
+}

@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Agent cache (about 100 MB, distributed separately as CLARA_agent_cache.zip)
+3_results/01_agent_cache/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# LaTeX build leftovers
+*.aux
+*.log
+*.out
+*.synctex.gz

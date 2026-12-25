@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the book chapter it accompanies."
+title: "CLARA: availability-aware multi-agent clinical decision support (code and results)"
+type: software
+version: 1.0.0
+authors:
+  - family-names: Kaza
+    given-names: Varun
+preferred-citation:
+  type: chapter
+  title: "Multi-Agent Healthcare Systems for Collaborative Clinical Decision Support"
+  authors:
+    - family-names: Kaza
+      given-names: Varun

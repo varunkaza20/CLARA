@@ -1,0 +1,66 @@
+{
+ "cardiac": {
+  "n": 299,
+  "p": 11,
+  "prev": 0.3211,
+  "miss": 0.0,
+  "views": 2.72,
+  "outfolds": 25
+ },
+ "birthwt": {
+  "n": 189,
+  "p": 8,
+  "prev": 0.3122,
+  "miss": 0.0,
+  "views": 1.64,
+  "outfolds": 16
+ },
+ "nodules": {
+  "n": 999,
+  "p": 16,
+  "prev": 0.2242,
+  "miss": 0.0,
+  "views": 1.16,
+  "outfolds": 4
+ },
+ "prostate": {
+  "n": 316,
+  "p": 15,
+  "prev": 0.1709,
+  "miss": 0.7,
+  "views": 2.72,
+  "outfolds": 25
+ },
+ "stranded": {
+  "n": 768,
+  "p": 10,
+  "prev": 0.4036,
+  "miss": 0.9,
+  "views": 2.52,
+  "outfolds": 22
+ },
+ "melanoma": {
+  "n": 191,
+  "p": 5,
+  "prev": 0.2984,
+  "miss": 0.0,
+  "views": 1.68,
+  "outfolds": 17
+ },
+ "lungca": {
+  "n": 186,
+  "p": 7,
+  "prev": 0.6505,
+  "miss": 4.15,
+  "views": 1.6,
+  "outfolds": 15
+ },
+ "ncbirths": {
+  "n": 1450,
+  "p": 8,
+  "prev": 0.0862,
+  "miss": 0.4,
+  "views": 1.08,
+  "outfolds": 2
+ }
+}
