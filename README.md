@@ -1,6 +1,6 @@
 # CLARA: availability-aware multi-agent clinical decision support
 
-Code, data and results for the book chapter *Multi-Agent Healthcare Systems for Collaborative Clinical Decision Support* (Varun Kaza).
+Code, data and results for the book chapter *CLARA: An Availability-Aware, Uncertainty-Aware and Explainable Agent Team for Clinical Decision Support*
 
 CLARA is a team of calibrated clinical agents (generalists, view specialists and leave-one-view-out colleagues) coordinated by a mediator that learns, for every availability scenario, how far each agent can be trusted. The team returns a calibrated probability, a split of its uncertainty into aleatoric and epistemic parts, a deferral decision, a conformal prediction set and an exact explanation. It is evaluated on 18 public clinical datasets under repeated stratified 5 x 5 cross-validation, with and without the loss of one measurement view at prediction time. No synthetic data are used anywhere.
 
@@ -78,10 +78,10 @@ Runtime on 2 CPU cores: step 01 about 1 h for all 18 datasets, step 08 about 1 h
 
 ## Environment
 
-Python 3.13, scikit-learn 1.9.1, xgboost 3.5.0, lightgbm 4.7.0, scipy 1.18.1, statsmodels 0.15.0, numpy 2.5.3, pandas 3.0.5, matplotlib 3.11.2, joblib 1.6.0. Linux, 2 CPU cores, 15 GB RAM, no GPU.
+Python 3.13, scikit-learn 1.9.1, xgboost 3.5.0, lightgbm 4.7.0, scipy 1.18.1, statsmodels 0.15.0, numpy 2.5.3, pandas 3.0.5, matplotlib 3.11.2, joblib 1.6.0. Linux, 2 CPU cores, 15 GB RAM.
 
 ## Notes
 
-- The data are real public records from the Rdatasets collection (see `2_data/DATA_SOURCES.md` for packages and terms).
+- The data are publicly available records from the Rdatasets collection (see `2_data/DATA_SOURCES.md` for packages and terms).
 - The split-site experiment adds Gaussian noise to shared logits. It is a robustness study and not a differential-privacy guarantee.
 - The scenario-recalibrated single-model baselines tie with CLARA on pooled outage log loss; the chapter reports this.
